@@ -5,3 +5,5 @@ Welcome to the WeeDeliver wiki!
 [Non-Functional Requirements](https://github.com/sbarnett1996/WeeDeliver/wiki/Non-Functional-Requirements)
 
 [Use-Case Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Use-Case-Diagram)
+
+[Improved Use-Case Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Improved-Use-Case-Diagram)
