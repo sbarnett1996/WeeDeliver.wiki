@@ -16,5 +16,6 @@
 |12| Vendor will be able to login to a separate dealer portal to be able to edit their WeeDeliver Storefront page |High| --- |
 |13| User will be able to post short reviews and ratings of vendors and their products |High| --- |
 |14| User will be able to specify how their product is delivered |High| Delivered to the door, person-to-person contact |
+|15| User will be able to login |High| --- |
 
 
