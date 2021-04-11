@@ -11,3 +11,5 @@ Welcome to the WeeDeliver wiki!
 [Registration Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Registration-Sequence-Diagram)
 
 [Login Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Login-Sequence-Diagram)
+
+[ID Upload Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/ID-Upload-Sequence-Diagram)
