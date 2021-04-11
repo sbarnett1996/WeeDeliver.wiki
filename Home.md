@@ -7,3 +7,5 @@ Welcome to the WeeDeliver wiki!
 [Use-Case Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Use-Case-Diagram)
 
 [Improved Use-Case Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Improved-Use-Case-Diagram)
+
+[Registration Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Registration-Sequence-Diagram)
