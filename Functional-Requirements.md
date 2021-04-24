@@ -1,5 +1,7 @@
 ## Functional Requirements 
 
+# NOTE. Some of the below use cases have been consolidated into others in the same list.
+
 | ID | REQUIREMENT | PRIORITY | COMMENT | 
 | --- | ---        | ---       | ---    |
 |1| User shall be able to create account |High| --- |
