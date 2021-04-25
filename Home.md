@@ -25,3 +25,5 @@ Welcome to the WeeDeliver wiki!
 [Contact Customer Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Contact-Customer-Sequence-Diagram)
 
 [Vendor Consultation Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Vendor-Consultation-Sequence-Diagram)
+
+[Shop Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Shop-Sequence-Diagram)
