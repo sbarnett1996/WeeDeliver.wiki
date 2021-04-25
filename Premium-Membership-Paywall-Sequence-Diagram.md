@@ -1,0 +1,1 @@
+## Premium Membership Paywall Sequence Diagram
