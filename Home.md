@@ -21,3 +21,5 @@ Welcome to the WeeDeliver wiki!
 [Checkout Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Checkout-Sequence-Diagram)
 
 [Contact Courier Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Contact-Courier-Sequence-Diagram)
+
+[Vendor Consultation Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Vendor-Consultation-Sequence-Diagram)
