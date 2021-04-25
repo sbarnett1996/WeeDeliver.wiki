@@ -13,3 +13,5 @@ Welcome to the WeeDeliver wiki!
 [Login Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Login-Sequence-Diagram)
 
 [ID Upload Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/ID-Upload-Sequence-Diagram)
+
+[Premium Membership Paywall](https://github.com/sbarnett1996/WeeDeliver/wiki/Premium-Membership-Paywall-Sequence-Diagram)
