@@ -29,3 +29,5 @@ Welcome to the WeeDeliver wiki!
 [Vendor Consultation Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Vendor-Consultation-Sequence-Diagram)
 
 [Shop Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Shop-Sequence-Diagram)
+
+[Maps API Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Maps-API-Function-Sequence-Diagram)
