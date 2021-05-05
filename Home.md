@@ -31,3 +31,5 @@ Welcome to the WeeDeliver wiki!
 [Shop Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Shop-Sequence-Diagram)
 
 [Maps API Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/Maps-API-Function-Sequence-Diagram)
+
+[User Review Sequence Diagram](https://github.com/sbarnett1996/WeeDeliver/wiki/User-Review-Sequence-Diagram)
